@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: authnexus-zerotrust
+  namespace: authnexus-zerotrust
+spec:
+  selector:
+    app: authnexus-zerotrust
+  ports:
+    - name: http
+      port: 8765
+      targetPort: 8765
