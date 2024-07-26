@@ -1,0 +1,8 @@
+site_name: AuthNexus ZeroTrust
+site_description: Reference identity gateway with secure authentication and authorization controls
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
