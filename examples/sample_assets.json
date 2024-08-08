@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "application_security",
+    "name": "Synthetic AuthNexus ZeroTrust asset",
+    "attributes": {
+      "mfa_required": false,
+      "password_min_length": 11.9,
+      "session_ttl_minutes": 61,
+      "refresh_token_rotation": false,
+      "csrf_protection": false,
+      "pkce_required": false,
+      "redirect_uri_wildcard": true,
+      "brute_force_protection": false,
+      "account_enumeration": true,
+      "cookie_secure": false,
+      "cookie_httponly": false,
+      "audit_events": false,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "mfa_required": true,
+      "password_min_length": 13,
+      "session_ttl_minutes": 59,
+      "refresh_token_rotation": true,
+      "csrf_protection": true,
+      "pkce_required": true,
+      "redirect_uri_wildcard": false,
+      "brute_force_protection": true,
+      "account_enumeration": false,
+      "cookie_secure": true,
+      "cookie_httponly": true,
+      "audit_events": true
+    }
+  }
+]
